@@ -1,12 +1,12 @@
-# FAQ
+This document contains a list of frequently asked questions.
+
+***
 
 Q1: Will AnkiDroid kill this (since it still doesn't use v3 scheduling)?
 
 A1: I don't have an Android device, so I don't know how AnkiDroid deals with the `customData` in the card field. At worst, FSRS4Anki could deal with the cards synced from AnkiDroid like the existing cards.
 
-
 ***
-
 
 Q2: Would a "dormant" deck not actively being used affect the results?
 
@@ -36,9 +36,7 @@ Q6: Once I started using this fsrs algorithm on my existing deck, if I ever have
 
 A6: The ease factor is modified by the v3 scheduler as usual, and FSRS4Anki doesn’t intervene in it. Fsrs only modifies the interval of cards. So you can go back without any problem.
 
-
 ***
-
 
 Q7: Once FSRS is running, which Anki settings will become irrelevant (in the sense that changing them won't affect scheduling anymore) and which won't?
 
