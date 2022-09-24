@@ -1,5 +1,6 @@
 
-| Add-on                                                       | Is it compatible? | Comment |
+| Add-on                                                       | Compatible? | Comment |
 | ------------------------------------------------------------ |-------------------| ------- |
+|[Advanced Review Bottom Bar](https://ankiweb.net/shared/info/1136455830)|No❌|It shows the interval given by Anki's built-in scheduler, not the custom scheduler.|
 | [Auto Ease Factor](https://ankiweb.net/shared/info/1672712021) | in test     |         |
 | [Delay siblings](https://ankiweb.net/shared/info/1369579727) | in test           |         |
