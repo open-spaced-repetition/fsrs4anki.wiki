@@ -1,1 +1,1 @@
-Welcome to the fsrs4anki wiki!
+Welcome to the FSRS4Anki wiki!
