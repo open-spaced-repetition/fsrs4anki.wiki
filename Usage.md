@@ -12,9 +12,7 @@ The default parameters of FSRS4Anki are trained from my review logs. If you want
 
 Upload your deck file or collection file, and run the notebook. Then you will get the optimal parameters for yourself in the Result. Just replace the default parameters with the output of the optimizer.
 
-
-![image](https://user-images.githubusercontent.com/32575846/192104942-ac93991a-c725-46d9-8d67-df21f347210f.png)
-
+![image](https://user-images.githubusercontent.com/32575846/192134035-48d99e47-b7bd-49e6-bba2-cf2b8eaaf2f4.png)
 
 ![image](https://user-images.githubusercontent.com/32575846/192104828-29c27694-5032-4580-b60b-ccee91a4defb.png)
 
