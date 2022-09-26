@@ -1,6 +1,6 @@
 # Scheduler
 
-Please copy the code in [fsrs4anki_scheduler.js](../blob/main/fsrs4anki_scheduler.js), paste it into the bottom of the deck options screen (need to enable the scheduler v3 in Preferences), and save the options. Then it starts to work.
+Please copy the code in [fsrs4anki_scheduler.js (click to open)](../blob/main/fsrs4anki_scheduler.js), paste it into the bottom of the deck options screen (need to enable the scheduler v3 in Preferences), and save the options. Then it starts to work.
 
 > Remember to use the dev version of Anki because the customData feature was implemented in Anki 2.1.55, which has not been released yet.
 
@@ -8,13 +8,17 @@ Please copy the code in [fsrs4anki_scheduler.js](../blob/main/fsrs4anki_schedule
 
 # Optimizer
 
-The default parameters of FSRS4Anki are trained from my review logs. If you want the algorithm more adaptive to yourself, please follow the guide in [fsrs4anki_optimizer.ipynb](../blob/main/fsrs4anki_optimizer.ipynb) to optimize the parameters from your review logs. Because the neural network model is hard to port to various platforms, I deploy the optimizer on Google Colab. You need to click the button `Open in Colab` to run it.
+The default parameters of FSRS4Anki are trained from my review logs. If you want the algorithm more adaptive to yourself, please follow the guide in [fsrs4anki_optimizer.ipynb (click to open)](../blob/main/fsrs4anki_optimizer.ipynb) to optimize the parameters from your review logs. Because the neural network model is hard to port to various platforms, I deploy the optimizer on Google Colab. You need to click the button `Open in Colab` to run it.
 
-Upload your deck file or collection file, and run the notebook. Then you will get the optimal parameters for yourself in the Result. Just replace the default parameters with the output of the optimizer.
+![image](https://user-images.githubusercontent.com/32575846/192200878-5f4c111f-40f7-4a63-b9cf-e9e9eba280cb.png)
 
-![image](https://user-images.githubusercontent.com/32575846/192134035-48d99e47-b7bd-49e6-bba2-cf2b8eaaf2f4.png)
+Upload your deck file or collection file, and run the notebook. 
 
-![image](https://user-images.githubusercontent.com/32575846/192104828-29c27694-5032-4580-b60b-ccee91a4defb.png)
+![image](https://user-images.githubusercontent.com/32575846/192201028-fd561adc-2f39-4984-abf2-e100243a80ae.png) ![image](https://user-images.githubusercontent.com/32575846/192201125-63c975e2-fedc-49d8-a918-14f0a7d4a6fd.png)
+
+Then you will get the optimal parameters for yourself in the Result. Just replace the default parameters with the output of the optimizer.
+
+![image](https://user-images.githubusercontent.com/32575846/192134035-48d99e47-b7bd-49e6-bba2-cf2b8eaaf2f4.png)![image](https://user-images.githubusercontent.com/32575846/192104828-29c27694-5032-4580-b60b-ccee91a4defb.png)
 
 > The default output is generated from my revlog. So they have no difference.
 
