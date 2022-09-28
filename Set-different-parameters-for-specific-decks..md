@@ -8,6 +8,9 @@ Copy the following code `<div id=deck style="color: rgba(0, 0, 0, 0);">{{Deck}}<
 
 ![image](https://user-images.githubusercontent.com/32575846/192762296-d7bd9b5e-d2d0-45af-b51d-95cd7774b353.png)
 
-# Step 3: 
+![image](https://user-images.githubusercontent.com/32575846/192768318-9d44e0b9-1a8a-48ff-83b8-a3d0b74d57c7.png)
 
-![image](https://user-images.githubusercontent.com/32575846/192760652-a4c20738-3962-48da-92cd-1f55cf4503e1.png)
+# Step 3: Set different parameters for specific decks
+
+![image](https://user-images.githubusercontent.com/32575846/192768598-eb378b83-e021-4546-b784-e38eb3a8e32b.png)
+
