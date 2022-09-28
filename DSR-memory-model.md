@@ -14,18 +14,32 @@
 # Parameters
 
 ```javascript
-var fs = [1,1];
-var fd = [1,-1,-1,0.2];
-var sw = [3,-0.8,-0.2,1.3,2.6,-0.2,0.6,1.5];
+var f_s = [1,1];
+var f_d = [1,-1,-1,0.2];
+var s_w = [3,-0.8,-0.2,1.3,2.6,-0.2,0.6,1.5];
 ```
 
 # Formula
 
-$S_0 = fs_0\cdot(fs_1\cdot(G-1)+1)$
+> $fs_i$, $fd_i$ and $sw_i$ denote f_s[i], f_d[i] and s_w[i]
 
-$D_0 = fd_0\cdot(fd_1\cdot(G-4)+1)$
+The initial stability after the first rating: 
 
-$S_r = S\cdot(sw_0\cdot D^{sw_1}\cdot S^{sw_2}\cdot(e^{sw_3\cdot(1-R)}-1)+1)$
+$$S_0(G) = fs_0\cdot(fs_1\cdot(G-1)+1)$$
 
-$S_f = sw_4\cdot D^{sw_5}\cdot S^{sw_6}\cdot e^{sw_7\cdot(1-R)}$
+The initial difficulty after the first rating: 
+
+$$D_0(G) = fd_0\cdot(fd_1\cdot(G-4)+1)$$
+
+The stability after recall:
+
+$$S_r(D,S,R) = S\cdot(sw_0\cdot D^{sw_1}\cdot S^{sw_2}\cdot(e^{sw_3\cdot(1-R)}-1)+1)$$
+
+The stability after forgetting:
+
+$$S_f(D,S,R) = sw_4\cdot D^{sw_5}\cdot S^{sw_6}\cdot e^{sw_7\cdot(1-R)}$$
+
+The difficulty after review:
+
+$$D'(D,G) = fd_3 \cdot D_0(3) +(1 - fd_3) * (D + fd_2 \cdot (G - 3))$$
 
