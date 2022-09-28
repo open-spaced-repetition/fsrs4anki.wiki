@@ -6,10 +6,10 @@
   - $S_f$: Stability after forgetting
 - $D$: Difficulty ($D \in [1, 10]$)
 - $G$: Grade (rating at Anki):
-  - $1$: again
-  - $2$: hard
-  - $3$: good
-  - $4$: easy
+  - $1$: `again`
+  - $2$: `hard`
+  - $3$: `good`
+  - $4$: `easy`
 
 # Parameters
 
@@ -49,7 +49,13 @@ where $R(t,S)=0.9$ when $t=S$.
 
 The stability after recall:
 
-$$S_r(D,S,R) = S\cdot(sw_0\cdot D^{sw_1}\cdot S^{sw_2}\cdot(e^{sw_3\cdot(1-R)}-1)+1)$$
+$$S_r(D,S,R) = S\cdot(e^{sw_0}\cdot D^{sw_1}\cdot S^{sw_2}\cdot(e^{sw_3\cdot(1-R)}-1)+1).$$
+
+Let $SInc$ denotes $\cfrac{S_r(D,S,R)}{S}$, here are some laws:
+
+1. The larger the $D$, the less the $SInc$.
+2. The larger the $S$, the less the $SInc$, which means the marginal effect on the consolidation of memory.
+3. The less the $R$, the larger the $SInc$, which means the desirable difficulty.
 
 ***
 
