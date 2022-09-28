@@ -7,7 +7,7 @@ And please note, open the inspector before you start the review.
 
 # How to see the execution of the scheduler?
 
-When you launch the inspector and click `Study Now`, you will see the following:
+Launch the inspector before you clicking `Study Now`, and then enter into a deck, you will see the following:
 
 ![image](https://user-images.githubusercontent.com/32575846/192134957-1c058d80-984e-4420-8206-5de5b404835a.png)
 
