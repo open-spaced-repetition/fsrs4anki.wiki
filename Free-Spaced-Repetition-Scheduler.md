@@ -11,12 +11,12 @@
   - $3$: `good`
   - $4$: `easy`
 
-# Parameters
+# Default Parameters
 
 ```javascript
 var f_s = [1,1];
 var f_d = [1,-1,-1,0.2];
-var s_w = [3,-0.8,-0.2,1.3,2.6,-0.2,0.6,1.5];
+var s_w = [3,-0.8,-0.2,1.3,2.2,-0.3,0.3,1.2];
 ```
 
 # Formula
@@ -60,9 +60,16 @@ Let $SInc$ denotes $\cfrac{S_r(D,S,R)}{S}$, here are some laws:
 
 ***
 
-The stability after forgetting:
+The stability after forgetting (i.e., post-lapse stability):
 
-$$S_f(D,S,R) = sw_4\cdot D^{sw_5}\cdot S^{sw_6}\cdot e^{sw_7\cdot(1-R)}$$
+$$S_f(D,S,R) = sw_4\cdot D^{sw_5}\cdot S^{sw_6}\cdot e^{sw_7\cdot(1-R)}.$$
+
+For example, if $D=2$ and $R=90\%$, with default parameters, $S_f(S=100) = 2.2\cdot 2^{-0.3} \cdot 100^{0.3} \cdot e^{1.2(1-0.9)} = 8$ and $S_f(S=1)=2$.
+
+You can play the function in [post-lapse stability - GeoGebra](https://www.geogebra.org/calculator/dzwn2zwh).
+
+![image](https://user-images.githubusercontent.com/32575846/192935271-3b868490-b893-41bd-873c-2a0cf9d96bb1.png)
+
 
 ***
 
