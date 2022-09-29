@@ -58,6 +58,10 @@ Let $SInc$ denotes $\cfrac{S_r(D,S,R)}{S}$, here are some laws:
 3. The less the $R$, the larger the $SInc$, which means the desirable difficulty.
 4. The $SInc$ is always bigger than 1.
 
+The following 3D visualization could help understand.
+
+![image](https://user-images.githubusercontent.com/32575846/192936891-1a3c4fd8-974b-4b87-ad76-8ba774500361.png)
+
 ***
 
 The stability after forgetting (i.e., post-lapse stability):
