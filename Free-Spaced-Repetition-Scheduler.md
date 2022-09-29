@@ -51,7 +51,7 @@ The stability after recall:
 
 $$S_r(D,S,R) = S\cdot(e^{sw_0}\cdot D^{sw_1}\cdot S^{sw_2}\cdot(e^{sw_3\cdot(1-R)}-1)+1).$$
 
-Let $SInc$ denotes $\cfrac{S_r(D,S,R)}{S}$, here are some laws:
+Let $SInc$ denotes $\cfrac{S_r(D,S,R)}{S}$, i.e., Anki's `factor`, here are some laws:
 
 1. The larger the $D$, the less the $SInc$.
 2. The larger the $S$, the less the $SInc$, which means the marginal effect on memory consolidation.
