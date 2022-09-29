@@ -17,6 +17,8 @@ The left window shows the running code of custom scheduling.
 
 ![image](https://user-images.githubusercontent.com/32575846/192135103-0cbe2eae-4e7e-449b-a1b6-70f4fb756900.png)
 
+Important!: Don't click the `show answer` before the code run to the end. You can use `F8` to execute to the end.
+
 # Details about the scheduler
 
 There are three parts of the scheduler's code.
