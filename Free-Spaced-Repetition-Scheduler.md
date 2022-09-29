@@ -54,8 +54,9 @@ $$S_r(D,S,R) = S\cdot(e^{sw_0}\cdot D^{sw_1}\cdot S^{sw_2}\cdot(e^{sw_3\cdot(1-R
 Let $SInc$ denotes $\cfrac{S_r(D,S,R)}{S}$, here are some laws:
 
 1. The larger the $D$, the less the $SInc$.
-2. The larger the $S$, the less the $SInc$, which means the marginal effect on the consolidation of memory.
+2. The larger the $S$, the less the $SInc$, which means the marginal effect on memory consolidation.
 3. The less the $R$, the larger the $SInc$, which means the desirable difficulty.
+4. The $SInc$ is always bigger than 1.
 
 ***
 
