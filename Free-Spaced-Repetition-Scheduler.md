@@ -64,7 +64,7 @@ The stability after forgetting (i.e., post-lapse stability):
 
 $$S_f(D,S,R) = sw_4\cdot D^{sw_5}\cdot S^{sw_6}\cdot e^{sw_7\cdot(1-R)}.$$
 
-For example, if $D=2$ and $R=90\%$, with default parameters, $S_f(S=100) = 2.2\cdot 2^{-0.3} \cdot 100^{0.3} \cdot e^{1.2(1-0.9)} = 8$ and $S_f(S=1)=2$.
+For example, if $D=2$ and $R=0.9$, with default parameters, $S_f(S=100) = 2.2\cdot 2^{-0.3} \cdot 100^{0.3} \cdot e^{1.2(1-0.9)} = 8$ and $S_f(S=1)=2$.
 
 You can play the function in [post-lapse stability - GeoGebra](https://www.geogebra.org/calculator/dzwn2zwh).
 
