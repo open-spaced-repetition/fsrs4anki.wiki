@@ -4,7 +4,7 @@
 - $S$: Stability (interval when R=90%)
   - $S_r$: Stability after recall
   - $S_f$: Stability after forgetting
-- $D$: Difficulty ($D \in [1, 10]$)
+- $D$: Difficulty ( $D \in [1, 10]$ )
 - $G$: Grade (rating at Anki):
   - $1$: `again`
   - $2$: `hard`
