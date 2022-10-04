@@ -2,8 +2,8 @@
 
 - $R$: Retrievability (probability of recall)
 - $S$: Stability (interval when R=90%)
-  - $S'_r$: new stability after recall
-  - $S'_f$: new stability after forgetting
+  - $S^\prime_r$: new stability after recall
+  - $S^\prime_f$: new stability after forgetting
 - $D$: Difficulty ( $D \in [1, 10]$ )
 - $G$: Grade (rating at Anki):
   - $1$: `again`
@@ -39,9 +39,9 @@ where the $D_0(3)=w_2$ when the first rating is `good`.
 
 The new difficulty after review:
 
-$$D'(D,G) = w_5 \cdot D_0(3) +(1 - w_5) \cdot (D + w_4 \cdot (G - 3)).$$
+$$D^\prime(D,G) = w_5 \cdot D_0(3) +(1 - w_5) \cdot (D + w_4 \cdot (G - 3)).$$
 
-It will calculate the new difficulty with $D' = D + w_4 \cdot (G - 3)$, and then apply the mean reversion $w_5 \cdot D_0(3) + (1 - w_5) \cdot D'$ to avoid "ease hell".
+It will calculate the new difficulty with $D^\prime = D + w_4 \cdot (G - 3)$, and then apply the mean reversion $w_5 \cdot D_0(3) + (1 - w_5) \cdot D^\prime$ to avoid "ease hell".
 
 ***
 
@@ -55,9 +55,9 @@ where $R(t,S)=0.9$ when $t=S$.
 
 The new stability after recall:
 
-$$S'_r(D,S,R) = S\cdot(e^{w_6}\cdot (11-D)\cdot S^{w_7}\cdot(e^{w_8\cdot(1-R)}-1)+1).$$
+$$S^\prime_r(D,S,R) = S\cdot(e^{w_6}\cdot (11-D)\cdot S^{w_7}\cdot(e^{w_8\cdot(1-R)}-1)+1).$$
 
-Let $SInc$ denotes $\cfrac{S'_r(D,S,R)}{S}$, i.e., Anki's `factor`, here are some laws:
+Let $SInc$ denotes $\cfrac{S^\prime_r(D,S,R)}{S}$, i.e., Anki's `factor`, here are some laws:
 
 1. The larger the $D$, the less the $SInc$.
 2. The larger the $S$, the less the $SInc$, which means the marginal effect on memory consolidation.
@@ -72,9 +72,9 @@ The following 3D visualization could help understand.
 
 The stability after forgetting (i.e., post-lapse stability):
 
-$$S'_f(D,S,R) = w_9\cdot D^{w_{10}}\cdot S^{w_{11}}\cdot e^{w_{12}\cdot(1-R)}.$$
+$$S^\prime_f(D,S,R) = w_9\cdot D^{w_{10}}\cdot S^{w_{11}}\cdot e^{w_{12}\cdot(1-R)}.$$
 
-For example, if $D=2$ and $R=0.9$, with default parameters, $S'_f(S=100) = 2\cdot 2^{-0.2} \cdot 100^{0.2} \cdot e^{1(1-0.9)} \approx 5$ and $S'_f(S=1) \approx 2$.
+For example, if $D=2$ and $R=0.9$, with default parameters, $S^\prime_f(S=100) = 2\cdot 2^{-0.2} \cdot 100^{0.2} \cdot e^{1(1-0.9)} \approx 5$ and $S^\prime_f(S=1) \approx 2$.
 
 You can play the function in [post-lapse stability - GeoGebra](https://www.geogebra.org/calculator/dzwn2zwh).
 
