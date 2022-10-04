@@ -14,28 +14,34 @@
 # Default Parameters
 
 ```javascript
-var f_s = [1,1];
-var f_d = [1,-1,-1,0.2];
-var s_w = [3,-0.8,-0.2,1.3,2.2,-0.3,0.3,1.2];
+var w = [1, 1, 5, -1, -1, 0.1, 1.5, -0.2, 0.8, 2, -0.2, 0.2, 1];
 ```
 
 # Formula
 
-> The $fs_i$, $fd_i$ and $sw_i$ denote f_s[i], f_d[i] and s_w[i].
+> The $w_i$ denotes w[i].
 
 The initial stability after the first rating: 
 
-$$S_0(G) = fs_0 + (G-1) \cdot fs_1,$$
+$$S_0(G) = w_0 + (G-1) \cdot w_1,$$
 
-where the $S_0(1)=fs_0$ is the initial stability when the first rating is `again`. When the first rating is `easy`, the initial stability is $S_0(4)=fs_0 + 3\cdot fs_1$.
+where the $S_0(1)=w_0$ is the initial stability when the first rating is `again`. When the first rating is `easy`, the initial stability is $S_0(4)=fs_0 + 3 \cdot w_1$.
 
 ***
 
 The initial difficulty after the first rating: 
 
-$$D_0(G) = fd_0 + (G-4) \cdot fd_1,$$
+$$D_0(G) = w_2 + (G-3) \cdot w_3,$$
 
-where the $D_0(4)=df_0$ when the first rating is `easy`.
+where the $D_0(3)=w_2$ when the first rating is `good`.
+
+***
+
+The new difficulty after review:
+
+$$D'(D,G) = w_5 \cdot D_0(3) +(1 - w_5) \cdot (D + w_4 \cdot (G - 3)).$$
+
+It will calculate the new difficulty with $D' = D + w_4 \cdot (G - 3)$, and then apply the mean reversion $w_5 \cdot D_0(3) + (1 - w_5) \cdot D'$ to avoid "ease hell".
 
 ***
 
@@ -49,7 +55,7 @@ where $R(t,S)=0.9$ when $t=S$.
 
 The new stability after recall:
 
-$$S'_r(D,S,R) = S\cdot(e^{sw_0}\cdot D^{sw_1}\cdot S^{sw_2}\cdot(e^{sw_3\cdot(1-R)}-1)+1).$$
+$$S'_r(D,S,R) = S\cdot(e^{w_6}\cdot (11-D)\cdot S^{w_7}\cdot(e^{w_8\cdot(1-R)}-1)+1).$$
 
 Let $SInc$ denotes $\cfrac{S'_r(D,S,R)}{S}$, i.e., Anki's `factor`, here are some laws:
 
@@ -66,19 +72,10 @@ The following 3D visualization could help understand.
 
 The stability after forgetting (i.e., post-lapse stability):
 
-$$S'_f(D,S,R) = sw_4\cdot D^{sw_5}\cdot S^{sw_6}\cdot e^{sw_7\cdot(1-R)}.$$
+$$S'_f(D,S,R) = w_9\cdot D^{w_{10}}\cdot S^{w_{11}}\cdot e^{w_{12}\cdot(1-R)}.$$
 
-For example, if $D=2$ and $R=0.9$, with default parameters, $S'_f(S=100) = 2.2\cdot 2^{-0.3} \cdot 100^{0.3} \cdot e^{1.2(1-0.9)} \approx 8$ and $S'_f(S=1) \approx 2$.
+For example, if $D=2$ and $R=0.9$, with default parameters, $S'_f(S=100) = 2\cdot 2^{-0.2} \cdot 100^{0.2} \cdot e^{1(1-0.9)} \approx 5$ and $S'_f(S=1) \approx 2$.
 
 You can play the function in [post-lapse stability - GeoGebra](https://www.geogebra.org/calculator/dzwn2zwh).
 
 ![image](https://user-images.githubusercontent.com/32575846/192935271-3b868490-b893-41bd-873c-2a0cf9d96bb1.png)
-
-
-***
-
-The new difficulty after review:
-
-$$D'(D,G) = fd_3 \cdot D_0(3) +(1 - fd_3) \cdot (D + fd_2 \cdot (G - 3)).$$
-
-It will calculate the new difficulty with $D' = D + fd_2 \cdot (G - 3)$, and then apply the mean reversion $fd_3 \cdot D_0(3) + (1 - fd_3) \cdot D'$ to avoid "ease hell".
