@@ -4,7 +4,7 @@ This document contains a list of frequently asked questions.
 
 Q1: Will AnkiDroid kill this (since it still doesn't use v3 scheduling)?
 
-A1: I don't have an Android device, so I don't know how AnkiDroid deals with the `customData` in the card field. At worst, FSRS4Anki could deal with the cards synced from AnkiDroid like the existing cards.
+A1: I don't have an Android device, so I don't know how AnkiDroid deals with the `customData` in the card field. At worst, FSRS4Anki could deal with the cards synced from AnkiDroid like the existing cards. And you can use [FSRS4Anki Helper](https://ankiweb.net/shared/info/759844606) to reschedule the existing cards.
 
 ***
 
