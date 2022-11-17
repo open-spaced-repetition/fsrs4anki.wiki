@@ -2,13 +2,13 @@
 
 Please copy the code in [fsrs4anki_scheduler.js (click to open)](../blob/main/fsrs4anki_scheduler.js), paste it into the bottom of the deck options screen (need to enable the scheduler v3 in Preferences), and save the options. Then it starts to work.
 
-> Remember to use the dev version of Anki because the customData feature was implemented in Anki 2.1.55, which has not been released yet.
+> Remember to use the dev version of Anki because the `customData` feature was implemented in Anki 2.1.55, which has not been released yet. You can download it at [Anki Betas](https://betas.ankiweb.net/intro.html).
 
 ![image](https://user-images.githubusercontent.com/32575846/192104793-46537cf5-ff93-4f9b-975d-6684ff843e98.png)
 
 # Optimizer
 
-The default parameters of FSRS4Anki are trained from my review logs. If you want the algorithm more adaptive to yourself, please follow the guide in [fsrs4anki_optimizer.ipynb (click to open)](../blob/main/fsrs4anki_optimizer.ipynb) to optimize the parameters from your review logs. Because the neural network model is hard to port to various platforms, I deploy the optimizer on Google Colab. You need to click the button `Open in Colab` to run it.
+The default parameters of FSRS4Anki are trained from my review logs. If you want the algorithm more adaptive to yourself, please follow the guide in [fsrs4anki_optimizer.ipynb (click to open)](../blob/main/fsrs4anki_optimizer.ipynb) to optimize the parameters from your review logs. Because the neural network model is hard to port to various platforms, I deploy the optimizer on Google Colab. To run it, you need to click the button `Open in Colab` button.
 
 ![image](https://user-images.githubusercontent.com/32575846/192200878-5f4c111f-40f7-4a63-b9cf-e9e9eba280cb.png)
 
@@ -32,7 +32,7 @@ Set parameters for your FSRS4Anki scheduler. Then click `Tools -> Reschedule car
 
 <img alt="image" src="https://user-images.githubusercontent.com/32575846/194027581-e29449de-c8db-4d1c-835d-e7a87c65bad5.png">
 
-PS: The helper will reschedule cards based on their entire review history, which is different from the FSRS4Anki scheduler. So it will also reschedule those cards scheduled by FSRS4Anki scheduler. It is a feature, not a bug. It can reschedule the card with the new parameters of FSRS4Anki if you used the optimizer to gain personalized parameters for yourself. And I argue that the interval given by the helper is more accurate than scheduler.
+PS: The helper will reschedule cards based on their entire review history, which is different from the FSRS4Anki scheduler. So it will also reschedule those cards scheduled by the FSRS4Anki scheduler. It is a feature, not a bug. It could reschedule the card with the new parameters of FSRS4Anki if you used the optimizer to gain personalized parameters for yourself. And I argue that the interval given by the helper is more accurate than the scheduler.
 
 # Simulator
 
