@@ -1,4 +1,4 @@
-Welcome to the FSRS4Anki wiki!
+# Welcome to the FSRS4Anki wiki!
 
 The tutorial on using FSRS: [Usage](https://github.com/open-spaced-repetition/fsrs4anki/wiki/Usage)
 
