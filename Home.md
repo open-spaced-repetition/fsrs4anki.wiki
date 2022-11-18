@@ -4,7 +4,9 @@ The tutorial on using FSRS: [Usage](https://github.com/open-spaced-repetition/fs
 
 The formula of memory on FSRS: [Free Spaced Repetition Scheduler](https://github.com/open-spaced-repetition/fsrs4anki/wiki/Free-Spaced-Repetition-Scheduler)
 
-The steps of execution on FSRS: [How does the scheduler work?](https://github.com/open-spaced-repetition/fsrs4anki/wiki/How-does-the-scheduler-work%3F)
+The training process of FSRS: [The fundamental of FSRS](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-fundamental-of-FSRS)
 
-The simple comparison between Anki's built-in schedule and FSRS: [Compare Anki's built in scheduler and FSRS
+The execution steps on FSRS: [How does the scheduler work?](https://github.com/open-spaced-repetition/fsrs4anki/wiki/How-does-the-scheduler-work%3F)
+
+The simple comparison between Anki's built-in schedule and FSRS: [Compare Anki's built-in scheduler and FSRS
 ](https://github.com/open-spaced-repetition/fsrs4anki/wiki/Compare-Anki's-built-in-scheduler-and-FSRS)
