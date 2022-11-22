@@ -71,7 +71,7 @@ With **MLE** and **BPTT**, we can then train the parameters of **DSR** directly 
 
 To get optimal retention, it needs to define "optimal". In [my paper](https://www.maimemo.com/paper/), the scheduling optimization is formulated to improve memory stability to the target level with minimum cost. For example, I need five reviews to stabilize a card to $S = 365$(days) with algorithm A, but only three reviews to achieve it with algorithm B. Therefore, algorithm B is more optimal than algorithm A.
 
-In a simplified case, algorithms only rely on retention. It is possible to enumerate each retention and calculate the expected cost, then pick the retention corresponding to the minimum cost.
+In a simplified case, assume that algorithms are only based on retention. It is possible to enumerate each retention and calculate the expected cost, then pick the retention corresponding to the minimum cost.
 
 ```python
 for percentage in tqdm.notebook.tqdm(range(96, 70, -2)):
