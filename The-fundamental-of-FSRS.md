@@ -69,6 +69,36 @@ With **MLE** and **BPTT**, we can then train the parameters of **DSR** directly 
 
 # Calculating the optimal retention
 
-To get optimal retention, it needs to define "optimal". In [my paper](https://www.maimemo.com/paper/), the scheduling optimization is formulated to improve memory stability to the target level with minimum cost. For example, I need five reviews to stabilize a card to 365 days with algorithm A, but only three reviews to achieve it with algorithm B. Therefore, algorithm B is more optimal than algorithm A.
+To get optimal retention, it needs to define "optimal". In [my paper](https://www.maimemo.com/paper/), the scheduling optimization is formulated to improve memory stability to the target level with minimum cost. For example, I need five reviews to stabilize a card to $S = 365$(days) with algorithm A, but only three reviews to achieve it with algorithm B. Therefore, algorithm B is more optimal than algorithm A.
 
 In a simplified case, algorithms only rely on retention. It is possible to enumerate each retention and calculate the expected cost, then pick the retention corresponding to the minimum cost.
+
+```python
+for percentage in tqdm.notebook.tqdm(range(96, 70, -2)):
+    recall = percentage / 100
+    repetitions_list = np.zeros((d_range, index_len))
+    repetitions_list[:,:-1] = max_repetitions
+    for d in range(d_range, 0, -1):
+        s0 = init_stability(d)
+        s0_index = stability2index(s0)
+        diff = max_repetitions
+        while diff > 0.1:
+            s0_repetitions = repetitions_list[d - 1][s0_index]
+            for s_index in range(index_len - 2, -1, -1):
+                stability = stability_list[s_index];
+                interval = max(1, round(stability * np.log(recall) / np.log(0.9)))
+                p_recall = np.power(0.9, interval / stability)
+                recall_s = cal_next_recall_stability(stability, p_recall, d, 1)
+                forget_d = min(d + d_offset, 10)
+                forget_s = cal_next_recall_stability(stability, p_recall, forget_d, 0)
+                recall_s_index = min(stability2index(recall_s), index_len - 1)
+                forget_s_index = max(stability2index(forget_s), 0)
+                recall_repetitions = repetitions_list[d - 1][recall_s_index] + r_repetitions
+                forget_repetitions = repetitions_list[forget_d - 1][forget_s_index] + f_repetitions
+                exp_repetitions = p_recall * recall_repetitions + (1.0 - p_recall) * forget_repetitions
+                if exp_repetitions < repetitions_list[d - 1][s_index]:
+                    repetitions_list[d - 1][s_index] = exp_repetitions
+            diff = s0_repetitions - repetitions_list[d - 1][s0_index]
+        df.loc[0 if pd.isnull(df.index.max()) else df.index.max() + 1] = [recall, d, s0_repetitions]
+
+```
