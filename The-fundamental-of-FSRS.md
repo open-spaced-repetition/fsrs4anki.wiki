@@ -75,4 +75,4 @@ In a simplified case, assume that algorithms are only based on retention. It is 
 
 ![image](https://user-images.githubusercontent.com/32575846/203460901-aba67650-0e29-4004-903b-45120953626c.png)
 
-The matrix $J$ records the minimum cost in all stability and difficulty values. The matrix $\pi$ records the minimum cost in all retention and difficulty values. The array $R^*$ records the optimal retention in each difficulty level. Finally, it can output the optimal retention by applying the weighted average to the array $R^*$.
+The matrix $J$ records the minimum cost in all stability and difficulty values. The matrix $\pi$ records the minimum cost in all retention and difficulty values. The array $R^\*$ records the optimal retention in each difficulty level. Finally, it can output the optimal retention by applying the weighted average to the array $R^\*$.
