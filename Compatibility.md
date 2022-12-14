@@ -6,3 +6,4 @@
 | [Auto Ease Factor](https://ankiweb.net/shared/info/1672712021)|Yes✅|`Ease Factor` doesn't affect the interval given by the FSRS.|
 | [Delay siblings](https://ankiweb.net/shared/info/1369579727) |Yes✅|         |
 | [autoLapseNewInterval](https://ankiweb.net/shared/info/372281481) |Yes✅|`New Interval` doesn't affect the interval given by the FSRS.|
+| [Straight Reward](https://ankiweb.net/shared/info/957961234) |Yes✅|`Ease Factor` doesn't affect the interval given by the FSRS.|
