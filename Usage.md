@@ -2,9 +2,10 @@
 
 Please copy the code in [fsrs4anki_scheduler.js (click to open)](../blob/main/fsrs4anki_scheduler.js), paste it into the bottom of the deck options screen (need to enable the scheduler v3 in Preferences), and save the options. Then it starts to work.
 
-> Remember to use the dev version of Anki because the `customData` feature was implemented in Anki 2.1.55, which has not been released yet. You can download it at [Anki Betas](https://betas.ankiweb.net/intro.html).
+> Remember to use the 2.1.55 version of Anki because the `customData` feature was implemented in Anki 2.1.55.
 
-![image](https://user-images.githubusercontent.com/32575846/192104793-46537cf5-ff93-4f9b-975d-6684ff843e98.png)
+![image](https://user-images.githubusercontent.com/32575846/209254065-9be5213f-a2c2-46a4-9f83-dea172314ab3.png)
+
 
 # Optimizer
 
@@ -18,7 +19,9 @@ Upload your deck file or collection file, and run the notebook.
 
 Then you will get the optimal parameters for yourself in the Result. Just replace the default parameters with the output of the optimizer.
 
-![image](https://user-images.githubusercontent.com/32575846/192134035-48d99e47-b7bd-49e6-bba2-cf2b8eaaf2f4.png)![image](https://user-images.githubusercontent.com/32575846/192104828-29c27694-5032-4580-b60b-ccee91a4defb.png)
+![image](https://user-images.githubusercontent.com/32575846/209254303-f76f3cd4-3f20-49d1-ad50-b0f532bc3c30.png)![image](https://user-images.githubusercontent.com/32575846/209254367-f5fdc49e-faa7-4022-ab26-06ea9d79a137.png)
+
+
 
 > The default output is generated from my revlog. So they have no difference.
 
