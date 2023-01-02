@@ -1,3 +1,5 @@
+<p align="center"><img src="https://user-images.githubusercontent.com/32575846/210218310-4575b0f3-c570-4c5f-acec-9d35206fc920.png" width="200" height="200" alt="fsrs"></p>
+
 # Welcome to the FSRS4Anki wiki!
 
 The tutorial on using FSRS: [Usage](https://github.com/open-spaced-repetition/fsrs4anki/wiki/Usage)
