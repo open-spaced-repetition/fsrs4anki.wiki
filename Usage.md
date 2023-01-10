@@ -2,7 +2,7 @@
 
 Please copy the code in [fsrs4anki_scheduler.js (click to open)](../blob/main/fsrs4anki_scheduler.js), paste it into the bottom of the deck options screen (need to enable the scheduler v3 in Preferences), and save the options. Then it starts to work.
 
-> Remember to use the 2.1.55 version of Anki because the `customData` feature was implemented in Anki 2.1.55.
+> Remember to use the **2.1.55+** version of Anki because the `customData` feature was implemented in Anki 2.1.55.
 
 ![image](https://user-images.githubusercontent.com/32575846/209254065-9be5213f-a2c2-46a4-9f83-dea172314ab3.png)
 
