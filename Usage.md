@@ -1,3 +1,5 @@
+Step-by-step version for average users (and you can ask questions here): [How to use the next-generation spaced repetition algorithm FSRS on Anki?](https://forums.ankiweb.net/t/how-to-use-the-next-generation-spaced-repetition-algorithm-fsrs-on-anki/25415)
+
 # Scheduler
 
 Please copy the code in [fsrs4anki_scheduler.js (click to open)](../blob/main/fsrs4anki_scheduler.js), paste it into the bottom of the deck options screen (need to enable the scheduler v3 in Preferences), and save the options. Then it starts to work.
