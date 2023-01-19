@@ -1,4 +1,4 @@
-Step-by-step version for average users (and you can ask questions here): [How to use the next-generation spaced repetition algorithm FSRS on Anki?](https://forums.ankiweb.net/t/how-to-use-the-next-generation-spaced-repetition-algorithm-fsrs-on-anki/25415)
+Step-by-step version for average users (and you can ask questions here): [How to use the next-generation spaced repetition algorithm FSRS on Anki?](https://forums.ankiweb.net/t/how-to-use-the-next-generation-spaced-repetition-algorithm-fsrs-on-anki/25415) （中文版：[如何在 Anki 上使用次世代间隔重复算法 FSRS？](https://zhuanlan.zhihu.com/p/591833332)）
 
 # Scheduler
 
