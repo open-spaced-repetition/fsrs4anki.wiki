@@ -1,4 +1,4 @@
-# Step 1: Add code to the front template of cards
+# Step 1: Add code to the front template of the cards
 
 Copy the following code `<div id=deck deck_name="{{Deck}}"></div>` and paste it in the front template of cards.
 
@@ -8,9 +8,9 @@ Copy the following code `<div id=deck deck_name="{{Deck}}"></div>` and paste it 
 
 ![image](https://user-images.githubusercontent.com/32575846/192762296-d7bd9b5e-d2d0-45af-b51d-95cd7774b353.png)
 
-![image](https://user-images.githubusercontent.com/32575846/192768318-9d44e0b9-1a8a-48ff-83b8-a3d0b74d57c7.png)
+![image](https://user-images.githubusercontent.com/32575846/215369494-9a14387f-14a2-4731-8d6f-87e39c23316c.png)
 
-# Step 3: Set different parameters for specific decks or sub decks
+# Step 3: Set different parameters for specific decks or sub-decks
 
+![image](https://user-images.githubusercontent.com/32575846/215369333-dc1d25d4-d16b-489b-bef8-e594581ae205.png)
 
-![image](https://user-images.githubusercontent.com/32575846/193453422-1829ae22-b187-4dcd-99dd-062e087cc7f9.png)
