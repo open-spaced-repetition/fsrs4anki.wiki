@@ -38,10 +38,10 @@ A6: The ease factor is modified by the v3 scheduler as usual, and FSRS4Anki does
 
 ***
 
-Q7: Once FSRS is running, which Anki settings will become irrelevant (in the sense that changing them won't affect scheduling anymore) and which won't?
+Q7: Once FSRS is running, which Anki settings will become irrelevant (in the sense that changing them won't affect scheduling anymore), and which won't?
 
-A7: FSRS only modifies the long-term scheduling. So `Learning steps` and `Relearning steps` work as usual. And I recommend using the default `Learning steps` and `Relearning steps`. It is best not to set a step of more than one day.
+A7: FSRS only modifies the long-term scheduling. So `Learning steps` and `Relearning steps` work as usual. And I recommend not setting a step of more than one day. For example, if your current steps are `10m 1h 1d 2d`, you had better remove the `1d 2d` from the steps.
 
 In the latest version of FSRS4Anki, `maximum interval`,  `easy bonus`, and `hard interval` have been supported. You can modify them in  [fsrs4anki_scheduler.js](../blob/main/fsrs4anki_scheduler.js). 
 
-The `graduating interval`, `easy interval`, `new interval`, `starting ease,` and `interval modifier` become irrelevant. The `requestRetention` of FSRS4Anki is equivalent to `interval modifier`.
+The `graduating interval`, `easy interval`, `new interval`, `starting ease,` and `interval modifier` become irrelevant. The `requestRetention` of FSRS4Anki is equivalent to the `interval modifier`.
