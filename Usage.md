@@ -6,6 +6,12 @@ Please copy the code in [fsrs4anki_scheduler.js (click to open)](../blob/main/fs
 
 > Remember to use the **2.1.55+** version of Anki because the `customData` feature was implemented in Anki 2.1.55.
 
+FSRS only modifies the long-term scheduling. So `Learning steps` and `Relearning steps` work as usual. And I recommend not setting a step of more than one day. For example, if your current steps are `10m 1h 1d 2d`, you had better remove the `1d 2d` from the steps.
+
+In the latest version of FSRS4Anki, `maximum interval`, `easy bonus`, and `hard interval` have been supported. You can modify them in [fsrs4anki_scheduler.js](https://github.com/open-spaced-repetition/fsrs4anki/blob/main/fsrs4anki_scheduler.js).
+
+The `graduating interval`, `easy interval`, `new interval`, `starting ease`, and `interval modifier` become irrelevant. The requestRetention of FSRS4Anki is equivalent to the `interval modifier`.
+
 ![image](https://user-images.githubusercontent.com/32575846/209254065-9be5213f-a2c2-46a4-9f83-dea172314ab3.png)
 
 
