@@ -27,9 +27,9 @@ Upload your deck file or collection file, and run the notebook.
 
 Then you will get the optimal parameters for yourself in the Result. Just replace the default parameters with the output of the optimizer.
 
-![image](https://user-images.githubusercontent.com/32575846/209254303-f76f3cd4-3f20-49d1-ad50-b0f532bc3c30.png)![image](https://user-images.githubusercontent.com/32575846/209254367-f5fdc49e-faa7-4022-ab26-06ea9d79a137.png)
+![image](https://user-images.githubusercontent.com/32575846/209254303-f76f3cd4-3f20-49d1-ad50-b0f532bc3c30.png)
 
-
+![image](https://user-images.githubusercontent.com/32575846/221179785-0b831fe3-48d4-48cf-a510-7686545befc7.png)
 
 > The default output is generated from my revlog. So they have no difference.
 
