@@ -10,7 +10,7 @@ Copy the following code `<div id=deck deck_name="{{Deck}}"></div>` and paste it 
 
 ![image](https://user-images.githubusercontent.com/32575846/215369494-9a14387f-14a2-4731-8d6f-87e39c23316c.png)
 
-# Step 3: Set different parameters for specific decks or sub-decks
+# Step 3: Set different parameters for specific decks and their sub-decks
 
-![image](https://user-images.githubusercontent.com/32575846/215369333-dc1d25d4-d16b-489b-bef8-e594581ae205.png)
+![image](https://user-images.githubusercontent.com/32575846/221179126-0942a10c-5dcc-4c76-a50f-29d13b554ac0.png)
 
