@@ -53,6 +53,12 @@ $$R(t,S) = (1 + \cfrac{t}{9 \cdot S})^{-1},$$
 
 where $R(t,S)=0.9$ when $t=S$.
 
+The function of interval is the reverse function of retrievability:
+
+$$I(R,S) = 9 \cdot S \cdot (\cfrac{1}{R} - 1),$$
+
+where $I(R,S)=S$ when $R=0.9$.
+
 ***
 
 The new stability after a successful review (the user pressed "Hard", "Good" or "Easy"):
@@ -115,6 +121,12 @@ The retrievability of $t$ days since the last review:
 $$R(t,S) = 0.9^{\frac{t}{S}},$$
 
 where $R(t,S)=0.9$ when $t=S$.
+
+The function of interval is the reverse function of retrievability:
+
+$$I(R,S) = S \cdot \cfrac{\ln(R)}{\ln(0.9)},$$
+
+where $I(R,S)=S$ when $R=0.9$.
 
 ***
 
