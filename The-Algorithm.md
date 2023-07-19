@@ -49,11 +49,11 @@ It will calculate the new difficulty with $D^\prime = D - w_4 \cdot (G - 3)$, an
 
 The retrievability after $t$ days since the last review:
 
-$$R(t,S) = (1 + \cfrac{t}{9 \cdot S})^{-1},$$
+$$R(t,S) = \left(1 + \cfrac{t}{9 \cdot S}\right)^{-1},$$
 
 where $R(t,S)=0.9$ when $t=S$.
 
-The function of interval is the reverse function of retrievability:
+The next interval can be calculated by solving for t in the above equation after putting the request retention in place of R:
 
 $$I(R,S) = 9 \cdot S \cdot (\cfrac{1}{R} - 1),$$
 
@@ -65,7 +65,7 @@ The new stability after a successful review (the user pressed "Hard", "Good" or 
 
 $$S^\prime_r(D,S,R,G) = S\cdot(e^{w_8} \cdot (11-D) \cdot S^{-w_9} \cdot (e^{w_{10}\cdot(1-R)}-1) \cdot w_{15}(\textrm{if G = 2}) \cdot w_{16}(\textrm{if G = 4}) + 1).$$
 
-Let $SInc$ (the increase in stability) denotes $\cfrac{S^\prime_r(D,S,R,G)}{S}$, i.e., Anki's `factor`.
+Let $SInc$ (the increase in stability) denotes $\cfrac{S^\prime_r(D,S,R,G)}{S}$, which is equivalent to Anki's factor.
 
 1. The larger the value of D, the smaller the $SInc$, which means that for difficult material, the increase in memory stability is smaller than for easy material.
 2. The larger the value of S, the smaller the $SInc$, which means that memory saturates. The more stable your memory is, the harder it is to make it even more stable.
