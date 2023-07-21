@@ -2,6 +2,14 @@ This document contains a list of frequently asked questions.
 
 ***
 
+Q0: Why should the graduating interval/learning steps be kept low with FSRS? What is considered as long interval by fsrs (from faq it seems maybe 1 day)?
+
+A0: Due to technical limitations, the FSRS scheduler doesn't know about the reviews that occur in the learning steps. So, even if the last learning step is greater than 1 day, the first interval set by the FSRS scheduler can be equal to 1 day. To prevent this unexpected behaviour, it is recommend to not use learning or relearning steps of more than or equal to 1 day.
+
+If you still want to use learning (or relearning) steps greater than one day, it is recommended to reschedule your cards daily using the FSRS helper add-on. The helper add-on can read the entire review history of the card and, thus, provide more accurate next intervals in such cases.
+
+***
+
 Q1: Will AnkiDroid kill this (since it still doesn't use v3 scheduling)?
 
 A1: `customData` is a field specific to scheduler v3. AnkiDroid don’t support it. FSRS4Anki deals with the cards synced from AnkiDroid like the existing old cards. And you can use [FSRS4Anki Helper](https://ankiweb.net/shared/info/759844606) to reschedule the existing cards. The helper will calculate the memory state for each card based on its entire review history. So it may be inconsistent with the FSRS4Anki in existing cards.
