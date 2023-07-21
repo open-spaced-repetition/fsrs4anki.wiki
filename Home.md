@@ -2,7 +2,7 @@
 
 # Welcome to the FSRS4Anki wiki!
 
-The tutorial on using FSRS: [Usage](https://github.com/open-spaced-repetition/fsrs4anki/wiki/Usage)
+The frequently asked questions list about FSRS: [FAQ](https://github.com/open-spaced-repetition/fsrs4anki/wiki/FAQ)
 
 The formula of memory on FSRS: [The Algorithm](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-Algorithm)
 
