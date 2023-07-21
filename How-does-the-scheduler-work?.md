@@ -43,6 +43,20 @@ The FSRS4Anki scheduler will calculate memory states from your rating and the DS
 
 ![image](https://user-images.githubusercontent.com/32575846/192137490-dba0944d-a163-469d-af2c-5e3f82efa0ce.png)
 
-If the memory states are lost, the FSRS4Anki scheduler will convert the Anki's built-in scheduling information to the memory states. 
+If the memory states are not available during review, the FSRS4Anki scheduler will convert the Anki's built-in scheduling information to the memory states. 
 
 ![image](https://user-images.githubusercontent.com/32575846/192137829-d987d748-5ff2-44a0-9aa3-d58d4cb52ebb.png)
+
+The `interval` and `factor` of Anki's built-in scheduling, an SM-2 variation, will be automatically converted to the memory states of FSRS.
+
+### Interval to Stability
+
+FSRS assumes the `interval` given by Anki equal `stability` * `Interval modifier`, so `stability` = `interval` / `Interval modifier` if the card's memory states are empty.
+
+> `Interval modifier` = `9 * (1 / requestRetention - 1)`
+
+### Ease Factor to Difficulty
+
+The stability after recall is $S^\prime_r(D,S,R,G) = S\cdot(e^{w_8} \cdot (11-D) \cdot S^{-w_9} \cdot (e^{w_{10}\cdot(1-R)}-1) \cdot w_{15}(\textrm{if G = 2}) \cdot w_{16}(\textrm{if G = 4}) + 1)$, so `ease factor` given by Anki equals $e^{w_8} \cdot (11-D) \cdot S^{-w_9} \cdot (e^{w_{10}\cdot(1-R)}-1)+1$. Then `difficulty` is calculated as:
+
+$$D = 11 - \cfrac{factor - 1}{e^{w_8}\cdot S^{-w_9}\cdot(e^{w_{10}\cdot(1-R)}-1)}.$$
