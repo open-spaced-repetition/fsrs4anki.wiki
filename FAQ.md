@@ -50,9 +50,9 @@ Q7: Once FSRS is running, which Anki settings will become irrelevant (in the sen
 
 A7: FSRS only modifies the long-term scheduling. So `Learning steps` and `Relearning steps` work as usual. And I recommend not setting a step of more than one day. For example, if your current steps are `10m 1h 1d 2d`, you had better remove the `1d 2d` from the steps.
 
-In the latest version of FSRS4Anki, `maximum interval`,  `easy bonus`, and `hard interval` have been supported. You can modify them in  [fsrs4anki_scheduler.js](../blob/main/fsrs4anki_scheduler.js). 
+In the latest version of FSRS4Anki, `maximum interval` has been supported. You can modify them in  [fsrs4anki_scheduler.js](../blob/main/fsrs4anki_scheduler.js). 
 
-The `graduating interval`, `easy interval`, `new interval`, `starting ease,` and `interval modifier` become irrelevant. The `requestRetention` of FSRS4Anki is equivalent to the `interval modifier`.
+The `graduating interval`, `easy interval`, `new interval`, `starting ease`, `interval modifier`,  `easy bonus`, and `hard interval` become irrelevant. The `requestRetention` of FSRS4Anki is equivalent to the `interval modifier`.
 
 ***
 
@@ -76,4 +76,10 @@ Step 3: Set different parameters for specific decks and their sub-decks
 
 ![image](https://user-images.githubusercontent.com/32575846/221179126-0942a10c-5dcc-4c76-a50f-29d13b554ac0.png)
 
+***
 
+You haven't seen the answer for your question? Here are many questions asked by others: https://github.com/open-spaced-repetition/fsrs4anki/issues?q=is%3Aissue+label%3Aquestion+
+
+If you still have trouble, please open a new issue to provide the details about that.
+
+https://github.com/open-spaced-repetition/fsrs4anki/issues/new/choose
