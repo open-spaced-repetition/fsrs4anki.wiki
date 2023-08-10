@@ -2,7 +2,7 @@ This document contains a list of frequently asked questions.
 
 ***
 
-Q0: Why should the graduating interval/learning steps be kept low with FSRS? What is considered as long interval by fsrs (from faq it seems maybe 1 day)?
+Q0: Why should the (re)learning steps be kept low with FSRS? What is considered as long interval by fsrs (from faq it seems maybe 1 day)?
 
 A0: Due to technical limitations, the FSRS scheduler doesn't know about the reviews that occur in the learning steps. So, even if the last learning step is greater than 1 day, the first interval set by the FSRS scheduler can be equal to 1 day. To prevent this unexpected behaviour, it is recommend to not use learning or relearning steps of more than or equal to 1 day.
 
