@@ -11,3 +11,8 @@ The training process of FSRS: [The mechanism of optimization](https://github.com
 The execution steps on FSRS: [How does the scheduler work?](https://github.com/open-spaced-repetition/fsrs4anki/wiki/How-does-the-scheduler-work%3F)
 
 The comparison among SM-2, FSRSv3, FSRSv4, and more: [The Benchmark](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-Benchmark)
+
+Other resources:
+
+- [FSRS explained, part 1: What it is and how it works](https://www.reddit.com/r/Anki/comments/15mab3r/fsrs_explained_part_1_what_it_is_and_how_it_works/)
+- [FSRS explained, part 2: Accuracy](https://www.reddit.com/r/Anki/comments/15mab6e/fsrs_explained_part_2_accuracy/)
