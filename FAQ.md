@@ -12,7 +12,11 @@ If you still want to use learning (or relearning) steps greater than one day, it
 
 Q1: Will AnkiDroid kill this (since it still doesn't use v3 scheduling)?
 
-A1: `customData` is a field specific to scheduler v3. AnkiDroid don’t support it. FSRS4Anki deals with the cards synced from AnkiDroid like the existing old cards. And you can use [FSRS4Anki Helper](https://ankiweb.net/shared/info/759844606) to reschedule the existing cards. The helper will calculate the memory state for each card based on its entire review history. So it may be inconsistent with the FSRS4Anki in existing cards.
+A1: AnkiDroid currently supports the v3 scheduler, which can be enabled through an advanced setting. However, it doesn't support custom scheduling yet, which is required for FSRS to work. AnkiDroid is expected to support FSRS in v2.17. For more details, please see: https://github.com/ankidroid/Anki-Android/issues/12620
+
+Till then, you can enable the "auto-reschedule after sync" option in the FSRS helper add-on. This way, when you sync your reviews from AnkiDroid to Desktop, they would be automatically rescheduled according to the FSRS algorithm. For best results, it is recommended to sync the reviews daily.
+
+However, if you only use AnkiDroid, you're out of luck.
 
 ***
 
