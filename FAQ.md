@@ -4,7 +4,7 @@ This document contains a list of frequently asked questions.
 
 Q0: Why should the (re)learning steps be kept low with FSRS? What is considered as long interval by fsrs (from faq it seems maybe 1 day)?
 
-A0: Due to technical limitations, the FSRS scheduler doesn't know about the reviews that occur in the learning steps. So, even if the last learning step is greater than 1 day, the first interval set by the FSRS scheduler can be equal to 1 day. To prevent this unexpected behaviour, it is recommend to not use learning or relearning steps of more than or equal to 1 day.
+A0: Due to limitations of Anki's custom scheduling, the FSRS scheduler can't determine whether the reviews in the learning or relearning steps occur on the same day or on different days. So, the scheduler assumes that all those reviews occur on the same day. This means that even if the last learning step is greater than 1 day, the first interval set by the FSRS scheduler can still be equal to 1 day. To prevent this unexpected behaviour, it is recommend to not use learning or relearning steps of more than or equal to 1 day.
 
 If you still want to use learning (or relearning) steps greater than one day, it is recommended to reschedule your cards daily using the FSRS helper add-on. The helper add-on can read the entire review history of the card and, thus, provide more accurate next intervals in such cases.
 
