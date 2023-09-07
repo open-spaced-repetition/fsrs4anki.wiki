@@ -82,6 +82,12 @@ Step 3: Set different parameters for specific decks and their sub-decks
 
 ***
 
+Q9: Can I use (addon name), which modifies Anki's algorithm and changes the math behind it, together with FSRS?
+
+A9: No. Any algorithm that affects Anki's built-in scheduler will either become useless once you start using FSRS, or will actively interfere with FSRS and cause problems.
+
+***
+
 You haven't seen the answer for your question? Here are many questions asked by others: https://github.com/open-spaced-repetition/fsrs4anki/issues?q=is%3Aissue+label%3Aquestion+
 
 If you still have trouble, please open a new issue to provide the details about that.
