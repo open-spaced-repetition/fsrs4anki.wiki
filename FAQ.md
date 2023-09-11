@@ -56,7 +56,7 @@ A7: FSRS only modifies the long-term scheduling. So `Learning steps` and `Relear
 
 In the latest version of FSRS4Anki, `maximum interval` has been supported. You can modify them in  [fsrs4anki_scheduler.js](../blob/main/fsrs4anki_scheduler.js). 
 
-The `graduating interval`, `easy interval`, `new interval`, `starting ease`, `interval modifier`,  `easy bonus`, and `hard interval` become irrelevant. The `requestRetention` of FSRS4Anki is equivalent to the `interval modifier`.
+The `graduating interval`, `easy interval`, `new interval`, `starting ease`, `interval modifier`,  `easy bonus`, and `hard interval` become irrelevant.
 
 ***
 
