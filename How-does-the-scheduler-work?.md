@@ -51,12 +51,19 @@ The `interval` and `factor` of Anki's built-in scheduling, an SM-2 variation, wi
 
 ### Interval to Stability
 
-FSRS assumes the `interval` given by Anki equal `stability` * `Interval modifier`, so `stability` = `interval` / `Interval modifier` if the card's memory states are empty.
+If the card's memory states are empty, FSRS assumes that the $\text{Interval}$ given by Anki is equal to $\text{Stability} \times \text{Interval modifier}$, where
+$\text{Interval modifier} = 9 \times \left(\frac{1}{\text{RequestRetention}} - 1 \right)$
 
-> `Interval modifier` = `9 * (1 / requestRetention - 1)`
+So, $\text{Stability} = \text{Interval} / \text{Interval modifier}$ 
 
 ### Ease Factor to Difficulty
 
-The stability after recall is $S^\prime_r(D,S,R,G) = S\cdot(e^{w_8} \cdot (11-D) \cdot S^{-w_9} \cdot (e^{w_{10}\cdot(1-R)}-1) \cdot w_{15}(\textrm{if G = 2}) \cdot w_{16}(\textrm{if G = 4}) + 1)$, so `ease factor` given by Anki equals $e^{w_8} \cdot (11-D) \cdot S^{-w_9} \cdot (e^{w_{10}\cdot(1-R)}-1)+1$. Then `difficulty` is calculated as:
+In SM-2, after a recall, the interval (stability) increases by the Ease Factor.
+
+In FSRS, after a recall, the stability increases by a factor of $(1 + e^{w_8} \cdot (11-D) \cdot S^{-w_9} \cdot (e^{w_{10}\cdot(1-R)}-1) \cdot w_{15}(\textrm{if G = 2}) \cdot w_{16}(\textrm{if G = 4}))$.
+
+If we equate these two, the Difficulty can be calculated as:
 
 $$D = 11 - \cfrac{factor - 1}{e^{w_8}\cdot S^{-w_9}\cdot(e^{w_{10}\cdot(1-R)}-1)}.$$
+
+After the stability and difficulty are calculated as above, they are used for the calculation of the next stability and the next difficulty (after the review).
