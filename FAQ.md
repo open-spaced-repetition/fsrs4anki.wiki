@@ -90,6 +90,14 @@ A9: No. Any algorithm that affects Anki's built-in scheduler will either become 
 
 ***
 
+Q10: FSRS is giving huge intervals to recently learnt cards. How can I fix this?
+
+A9: For many users, the default scheduler in Anki (SM-2) tends to show new cards at unnecessarily short intervals. So, when users switch to FSRS, they tend to feel that the intervals given to new cards are too large. But these larger intervals match the target retention (configured in the scheduler code) better. By using these larger intervals, FSRS can prevent many of the unnecessary reviews that happen when using SM-2. So, it is advisable to try using these larger first intervals for a few days and see how it goes.
+
+If you still want to decrease the intervals, you can increase the requestRetention in the scheduler. But note that this will decrease all the intervals, not just the first intervals.
+
+***
+
 You haven't seen the answer for your question? Here are many questions asked by others: https://github.com/open-spaced-repetition/fsrs4anki/issues?q=is%3Aissue+label%3Aquestion+
 
 If you still have trouble, please open a new issue to provide the details about that.
