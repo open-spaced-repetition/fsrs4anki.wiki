@@ -92,9 +92,21 @@ A9: No. Any algorithm that affects Anki's built-in scheduler will either become 
 
 Q10: FSRS is giving huge intervals to recently learnt cards. How can I fix this?
 
-A9: For many users, the default scheduler in Anki (SM-2) tends to show new cards at unnecessarily short intervals. So, when users switch to FSRS, they tend to feel that the intervals given to new cards are too large. But these larger intervals match the target retention (configured in the scheduler code) better. By using these larger intervals, FSRS can prevent many of the unnecessary reviews that happen when using SM-2. So, it is advisable to try using these larger first intervals for a few days and see how it goes.
+A10: For many users, the default scheduler in Anki (SM-2) tends to show new cards at unnecessarily short intervals. So, when users switch to FSRS, they tend to feel that the intervals given to new cards are too large. But these larger intervals match the target retention (configured in the scheduler code) better. By using these larger intervals, FSRS can prevent many of the unnecessary reviews that happen when using SM-2. So, it is advisable to try using these larger first intervals for a few days and see how it goes.
 
 If you still want to decrease the intervals, you can increase the requestRetention in the scheduler. But note that this will decrease all the intervals, not just the first intervals.
+
+***
+
+Q11: How can I grade the card to make FSRS more effective?
+
+A11: The grade should be chosen based only on how easy it was to answer the card, not how long you want to wait until you see it again. 
+
+For example, if you habitually avoid the easy button because it shows long intervals, you can end up in a negative cycle: You'd be making the "easy" situations even rarer and easy grade's intervals longer and longer.
+
+This means you should ignore the intervals shown above the answer buttons and instead focus on how well you recall the information.
+
+If you still want to see a deck sooner rather than later, for example because you have an exam coming up, you can use the Advance function of the Helper add-on. Advance is the preferable method because it doesn't skew the grading history of the cards.
 
 ***
 
