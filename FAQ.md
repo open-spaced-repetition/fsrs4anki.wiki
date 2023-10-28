@@ -110,6 +110,12 @@ If you still want to see a deck sooner rather than later, for example because yo
 
 ***
 
+Q12: I only use "Again" and "Good", will FSRS work fine?
+
+A12: Whether using only two buttons affects accuracy negatively isn't entirely clear yet, but so far the data suggests that FSRS can be accurate regardless.
+
+***
+
 You haven't seen the answer for your question? Here are many questions asked by others: https://github.com/open-spaced-repetition/fsrs4anki/issues?q=is%3Aissue+label%3Aquestion+
 
 If you still have trouble, please open a new issue to provide the details about that.
