@@ -3,6 +3,8 @@
 
 # Welcome to the FSRS4Anki wiki!
 
+A brief overview of FSRS: [ABC of FSRS](https://github.com/open-spaced-repetition/fsrs4anki/wiki/ABC-of-FSRS)
+
 The frequently asked questions list about FSRS: [FAQ](https://github.com/open-spaced-repetition/fsrs4anki/wiki/FAQ)
 
 The formula of memory on FSRS: [The Algorithm](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-Algorithm)
