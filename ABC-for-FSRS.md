@@ -13,7 +13,7 @@ FSRS analyzes the user's review history and determines the optimal parameters th
 
 Users don't have to tweak parameters manually, what they need to do instead is choose the value of their desired retention. Values between 70% and 97% are considered reasonable. In other words, with FSRS, users can target a specific value of retention, allowing them to balance how much they remember and how many reviews they have to do (higher retention leads to more reviews per day).
 
-FSRS has some other advantages when compared to Anki's default algorithm. With FSRS, users have to do 20–30% fewer reviews than with Anki's default algorithm to maintain the same level of retention. FSRS is also much better at dealing with overdue reviews. [The helper add-on](https://github.com/open-spaced-repetition/fsrs4anki-helper) also provides useful features that are not available otherwise.
+FSRS has some other advantages when compared to Anki's default algorithm. With FSRS, users have to do 20–30% fewer reviews than with Anki's default algorithm to maintain the same level of retention. FSRS is also much better at scheduling cards that have been reviewed with a delay (overdue reviews). [The helper add-on](https://github.com/open-spaced-repetition/fsrs4anki-helper) also provides useful features that are not available otherwise.
 
 If you want to use the standalone version of FSRS, please read [this guide](https://github.com/open-spaced-repetition/fsrs4anki#how-to-get-started). If your Anki version is 23.10 or newer, read [this guide](https://github.com/open-spaced-repetition/fsrs4anki/blob/main/docs/tutorial.md) instead.
 
