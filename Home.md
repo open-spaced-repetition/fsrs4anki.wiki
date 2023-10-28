@@ -5,15 +5,15 @@
 
 A brief overview of FSRS: [ABC of FSRS](https://github.com/open-spaced-repetition/fsrs4anki/wiki/ABC-of-FSRS)
 
-The frequently asked questions list about FSRS: [FAQ](https://github.com/open-spaced-repetition/fsrs4anki/wiki/FAQ)
+Frequently asked questions about FSRS: [FAQ](https://github.com/open-spaced-repetition/fsrs4anki/wiki/FAQ)
 
-The formula of memory on FSRS: [The Algorithm](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-Algorithm)
+The formulas of memory used in FSRS: [The Algorithm](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-Algorithm)
 
 The training process of FSRS: [The mechanism of optimization](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-mechanism-of-optimization)
 
-The execution steps on FSRS: [How does the scheduler work?](https://github.com/open-spaced-repetition/fsrs4anki/wiki/How-does-the-scheduler-work%3F)
+The execution steps of FSRS: [How does the scheduler work?](https://github.com/open-spaced-repetition/fsrs4anki/wiki/How-does-the-scheduler-work%3F)
 
-The comparison among SM-2, FSRSv3, FSRSv4, and more: [The Benchmark](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-Benchmark)
+The comparison of SM-2, FSRS v3, FSRS v4, and other algorithms: [The Benchmark](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-Benchmark)
 
 Other resources:
 
