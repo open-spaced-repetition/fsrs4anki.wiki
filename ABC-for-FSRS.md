@@ -20,3 +20,5 @@ If you want to use the standalone version of FSRS, please read [this guide](http
 Additionally, if you want to see how FSRS performs in comparison to other algorithms, read these pages: [Benchmark](https://github.com/open-spaced-repetition/fsrs-benchmark) and [FSRS vs SM-17](https://github.com/open-spaced-repetition/fsrs-vs-sm17), one of the most recent SuperMemo algorithms.
 
 If you have any further questions, check [FAQ](https://github.com/open-spaced-repetition/fsrs4anki/wiki/FAQ).
+
+If you are curious about the history of spaced repetition itself, here is [a great article](https://github.com/open-spaced-repetition/fsrs4anki/wiki/Spaced-Repetition-Algorithm:-A-Three%E2%80%90Day-Journey-from-Novice-to-Expert).
