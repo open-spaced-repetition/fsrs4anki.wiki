@@ -18,4 +18,4 @@ The comparison of SM-2, FSRS v3, FSRS v4, and other algorithms: [The Benchmark](
 Other resources:
 
 - [FSRS explained, part 1: What it is and how it works](https://www.reddit.com/r/Anki/comments/15mab3r/fsrs_explained_part_1_what_it_is_and_how_it_works/)
-- [FSRS explained, part 2: Accuracy](https://www.reddit.com/r/Anki/comments/15mab6e/fsrs_explained_part_2_accuracy/)
+- [FSRS is now the most accurate spaced repetition algorithm in the world](https://www.reddit.com/r/Anki/s/JoTagvMrBX)
