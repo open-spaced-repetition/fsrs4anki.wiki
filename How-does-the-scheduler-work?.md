@@ -1,3 +1,7 @@
+# Update
+
+This wiki page describes the execution process of the custom scheduling code, which has been outdated since FSRS was integrated into Anki 23.10+ and AnkiDroid 2.17+.
+
 # Requirement
 
 To more deeply understand the working process of the FSRS4Anki scheduler, we recommend you install [AnkiWebView Inspector
