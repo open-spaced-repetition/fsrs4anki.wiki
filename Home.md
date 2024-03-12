@@ -13,4 +13,7 @@ The training process of FSRS: [The mechanism of optimization](https://github.com
 
 The comparison of SM-2, FSRS v3, FSRS v4, and other algorithms: [The Benchmark](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-Benchmark)
 
-Other resources: [Some posts and articles about FSRS](https://www.reddit.com/r/Anki/comments/18jvyun/some_posts_and_articles_about_fsrs/)
+Other resources/tools: 
+
+- [Some posts and articles about FSRS](https://www.reddit.com/r/Anki/comments/18jvyun/some_posts_and_articles_about_fsrs/)
+- [Anki FSRS Visualizer (xiety.github.io)](https://xiety.github.io/anki_fsrs_visualizer/)
