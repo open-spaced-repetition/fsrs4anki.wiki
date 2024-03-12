@@ -1,28 +1,26 @@
 # Definition
 
-There are two main factors important in spaced repetition:
+When we talk about spaced repetition, two things really matter:
 
-1. How much cards I will memorize? (memorization)
-2. How much time it will take? (workload)
+1. How many flashcards will I remember? (memorization)
+2. How long will it take? (workload)
 
-We want to maximize the memorization and minimize the workload, and they are both related with the desired retention.
+We want to remember as much as possible without it taking too much time. Both goals depend on the desired retention in FSRS.
 
-Let's say that the new card per day is constant and all reviews are done without any delay. We will have high memorization with high desired retention based on the following equation:
+Imagine we’re adding new cards constantly every day and doing reviews on time. Our memorization will be high if we set a high desired retention.
 
 $memorization = \sum\limits_{i=1}^n R_i$,
 
-where the $n$ is the number of learned cards and the $R$ is the retrievability of each learned card.
+where $n$ is how many cards we’ve learned, and $R_$ is the probability we can recall each card.
 
-But we also have high workload because the interval is short when the desired retention is high. With short intervals, we need to reviews cards more high frequency.
+But high desired retention means we have to review cards more often, which increases our workload. When we lower our desired retention, both our workload and how much we remember go down. However, if the desired retention is really low (like under 70%), we forget a lot and have to relearn cards, making our workload go up again.
 
 As the desired retention decrease, the workload and memorization both decrease. But the tendency reverses when the desired retention is very low (usually lower than 70%) because we have to relearn a lot of forgotten cards.
 
-So the shape of curve of workload and desired retention is U.
+This makes a U-shape when we plot how long we have to review against what desired retention we set.
 
 ![image](https://github.com/open-spaced-repetition/fsrs4anki/assets/32575846/cb1aa100-e9e0-4ffb-8241-1e14b38331c9)
 
-Then, we can calculate the workload per memorization and draw this graph:
+Next, if we look at workload compared to memorization, we can draw another graph. This shows us that the optimal retention is around 85%.
 
 ![image](https://github.com/open-spaced-repetition/fsrs4anki/assets/32575846/9b51f0dc-667f-453d-a3fd-148525123073)
-
-It's obvious that the optimal retention is ~85%.
