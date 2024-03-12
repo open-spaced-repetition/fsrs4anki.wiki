@@ -24,3 +24,7 @@ This makes a U-shape when we plot how long we have to review against what desire
 Next, if we look at workload compared to memorization, we can draw another graph. This shows us that the optimal retention is around 85%.
 
 ![image](https://github.com/open-spaced-repetition/fsrs4anki/assets/32575846/9b51f0dc-667f-453d-a3fd-148525123073)
+
+# Simulation
+
+> work in progress
