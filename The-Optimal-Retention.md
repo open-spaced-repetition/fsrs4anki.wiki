@@ -11,7 +11,7 @@ Imagine we’re adding new cards constantly every day and doing reviews on time.
 
 $knowledge = \sum\limits_{i=1}^n R_i$,
 
-where $n$ is how many cards we’ve learned, and $R_i$ is the probability we can recall each card. Simply put, it's the sum of all probabilities of recalling a card.
+where $n$ is how many cards we’ve learned, and $R_i$ is the probability we can recall the i-th card. Simply put, it's the sum of all probabilities of recalling a card.
 
 But high desired retention means we have to review cards more often, which increases our workload. When we lower our desired retention, both our workload and how much we remember go down. However, if the desired retention is really low, we forget a lot and have to relearn cards, making our workload go up again. There are two "forces" at play here:
 1) As desired retention increases, intervals become shorter, and therefore the number of reviews per day increases.
