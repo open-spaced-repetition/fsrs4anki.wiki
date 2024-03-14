@@ -21,7 +21,7 @@ As a result, if we plot the workload as a function of desired retention, it will
 
 ![image](https://github.com/open-spaced-repetition/fsrs4anki/assets/32575846/0e82a1fc-30b0-488b-96b0-cb4c9a09f3b1)
 
-The same is true if we divide workload by knowledge (the formula in the beginning of this article), which tells us how much we will have to study *relative* to how much we will remember. However, the exact value of desired retention that corresponds to the minimum is now different.
+The same is true if we divide workload by knowledge (the formula in the beginning of this article), which tells us how much we will have to study *relative* to how much we will remember. However, the exact value of desired retention that corresponds to the minimum is now slightly different.
 
 ![image](https://github.com/open-spaced-repetition/fsrs4anki/assets/32575846/5acfef80-1898-4c7f-a55f-230f4aebf41f)
 
