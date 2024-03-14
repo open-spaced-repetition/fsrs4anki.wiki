@@ -16,4 +16,4 @@ The comparison of SM-2, FSRS v3, FSRS v4, and other algorithms: [The Benchmark](
 Other resources/tools: 
 
 - [Some posts and articles about FSRS](https://www.reddit.com/r/Anki/comments/18jvyun/some_posts_and_articles_about_fsrs/)
-- [Anki FSRS Visualizer (xiety.github.io)](https://xiety.github.io/anki_fsrs_visualizer/)
+- [Anki FSRS Visualizer (open-spaced-repetition.github.io)](https://open-spaced-repetition.github.io/anki_fsrs_visualizer/)
