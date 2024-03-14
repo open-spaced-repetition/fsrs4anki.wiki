@@ -53,9 +53,9 @@ Here's a step-by-step overview of the simulation:
      - Update daily review counts, learning counts, memorized counts, and total costs.
 
 4. **Return Results**:
-   - Return arrays of daily memorized counts, review counts, learning counts, and daily total costs.
+   - Return arrays of memorized counts, review counts, learning counts, and daily total costs.
 
-The daily memorized count is the total knowledge acquired from the first day to the current day in the simulation. The review count is the number of cards reviewed during the current day. The learn count is the number of new cards learned during the current day. The daily total cost is time spent reviewing cards and learning new cards during the current day.
+The memorized count is the total knowledge acquired from the first day to the current day in the simulation. The review count is the number of cards reviewed during the current day. The learn count is the number of new cards learned during the current day. The daily total cost is time spent reviewing cards and learning new cards during the current day.
 
 # Optimization
 
