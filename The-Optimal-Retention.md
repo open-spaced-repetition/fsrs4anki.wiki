@@ -17,7 +17,7 @@ But high desired retention means we have to review cards more often, which incre
 1) As desired retention increases, intervals become shorter, and therefore the number of reviews per day increases.
 2) As desired retention decreases, we forget more and therefore have to re-learn more of our material.
 
-As a result, if we plot the workload as a function of desired retention, it will have a U-shape.
+As a result, if we plot the workload as a function of desired retention, it will be U-shaped.
 
 ![image](https://github.com/open-spaced-repetition/fsrs4anki/assets/32575846/cb1aa100-e9e0-4ffb-8241-1e14b38331c9)
 
