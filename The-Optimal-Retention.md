@@ -62,3 +62,5 @@ The memorized count is the total knowledge acquired from the first day to the cu
 With the simulator, it's possible to predict the workload for each desired retention level. The optimizer uses [Brent's method](https://en.wikipedia.org/wiki/Brent%27s_method) to find the optimal retention.
 
 Code: https://github.com/open-spaced-repetition/fsrs-rs/blob/0634cb08b08fecb96b0b8a9caba4a5e6938e85bb/src/optimal_retention.rs#L478-L589
+
+Note: Before Anki 24.04, the goal was maximizing the knowledge​ acquisition, but in Anki 24.04 and newer, the goal is minimizing ​workload/knowledge.
