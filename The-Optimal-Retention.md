@@ -3,7 +3,7 @@
 When we talk about spaced repetition, two things really matter:
 
 1. How many flashcards will I remember? (knowledge acquisition)
-2. How long will it take? (workload in minutes of studying per day)
+2. How much time will it take? (workload in minutes of studying per day)
 
 We want to remember as much as possible while spending as little time as possible. In FSRS, both minimizing the workload and maximizing the rate of knowledge acquisition can be achieved by choosing the right value of desired retention.
 
