@@ -1,6 +1,6 @@
 # Definition
 
-When talking about spaced repetition, we must consider two factors:
+When talking about spaced repetition, we are concerned about two factors:
 
 1. How many flashcards will I remember? (knowledge acquisition)
 2. How much time will it take? (workload in minutes of studying per day)
