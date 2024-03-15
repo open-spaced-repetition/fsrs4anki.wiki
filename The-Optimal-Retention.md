@@ -5,7 +5,7 @@ When we talk about spaced repetition, two things really matter:
 1. How many flashcards will I remember? (knowledge acquisition)
 2. How much time will it take? (workload in minutes of studying per day)
 
-We want to remember as much as possible while spending as little time as possible. In FSRS, both minimizing the workload and maximizing the knowledge acquisition can be achieved by choosing the right value of desired retention.
+We want to remember as much as possible while spending as little time as possible. In FSRS, both minimizing the workload and maximizing knowledge acquisition can be achieved by choosing the right value of desired retention.
 
 Imagine we’re adding new cards constantly every day and doing reviews on time. Our knowledge acquisition will be high if we set a high desired retention.
 
@@ -63,4 +63,4 @@ With the simulator, it's possible to predict the workload for each desired reten
 
 Code: https://github.com/open-spaced-repetition/fsrs-rs/blob/0634cb08b08fecb96b0b8a9caba4a5e6938e85bb/src/optimal_retention.rs#L478-L589
 
-Note: Before Anki 24.04, the goal was maximizing the knowledge acquisition (maximizing the sum of all probabilities of recall), but in Anki 24.04 and newer, the goal is minimizing workload/knowledge (minutes of studying divided by the aforementioned sum).
+Note: Before Anki 24.04, the goal was maximizing knowledge acquisition (maximizing the sum of all probabilities of recall), but in Anki 24.04 and newer, the goal is minimizing workload/knowledge (minutes of studying divided by the aforementioned sum).
