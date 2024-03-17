@@ -19,6 +19,8 @@ However, a high desired retention means we must review cards more often, which i
 
 As a result, if we plot the workload as a function of desired retention, the graph has a point of minimum workload.
 
+**Note**: the following graphs are generated from the default parameters of FSRS. The real graphs vary among different learners.
+
 ![image](https://github.com/open-spaced-repetition/fsrs4anki/assets/32575846/0e82a1fc-30b0-488b-96b0-cb4c9a09f3b1)
 
 A similar graph is obtained if we divide workload by the acquired knowledge (the formula at the beginning of this article), which tells us how much we will have to study *relative* to how much we will remember. However, the value of the desired retention that corresponds to this minimum is slightly different.
