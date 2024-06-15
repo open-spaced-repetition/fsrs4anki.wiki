@@ -11,7 +11,7 @@ The formulas of memory used in FSRS: [The Algorithm](https://github.com/open-spa
 
 The training process of FSRS: [The mechanism of optimization](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-mechanism-of-optimization)
 
-The comparison of SM-2, FSRS v3, FSRS v4, and other algorithms: [The Benchmark](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-Benchmark)
+The comparison of SM-2, FSRS v3, FSRS v4, and other algorithms: [The Benchmark](https://github.com/open-spaced-repetition/srs-benchmark)
 
 Other resources/tools: 
 
