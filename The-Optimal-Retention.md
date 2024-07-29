@@ -1,3 +1,5 @@
+aka **C**ompute **M**inimum **R**ecommended **R**etention (CMRR)
+
 # Definition
 
 When talking about spaced repetition, we are concerned about two factors:
