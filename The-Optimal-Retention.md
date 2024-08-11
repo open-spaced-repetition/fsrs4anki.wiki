@@ -23,11 +23,11 @@ As a result, if we plot the workload as a function of desired retention, the gra
 
 **Note**: the following graphs are generated from the default parameters of FSRS. The real graphs vary among different learners.
 
-![image](https://github.com/open-spaced-repetition/fsrs4anki/assets/32575846/0e82a1fc-30b0-488b-96b0-cb4c9a09f3b1)
+![image](https://github.com/user-attachments/assets/57e1c61a-c288-401c-848a-8723d81c7ac7)
 
 A similar graph is obtained if we divide workload by the acquired knowledge (the formula at the beginning of this article), which tells us how much we will have to study *relative* to how much we will remember. However, the value of the desired retention that corresponds to this minimum is slightly different.
 
-![image](https://github.com/open-spaced-repetition/fsrs4anki/assets/32575846/5acfef80-1898-4c7f-a55f-230f4aebf41f)
+![image](https://github.com/user-attachments/assets/1fbaf201-6697-467e-adef-7bf5958e4184)![image](https://github.com/user-attachments/assets/b72af322-be5e-48ce-9065-7fd259779837)
 
 Minimizing workload/knowledge seems to be more practical than minimizing the workload. For example, if you had to study 30 minutes per day to achieve 80% retention and 31 minutes per day to achieve 90% retention, you would likely agree to study for one extra minute to remember 10% more.
 
