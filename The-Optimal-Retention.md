@@ -15,6 +15,10 @@ Total knowledge can be taken as the sum of the probability of recall of each car
 
 Mathematically, $\text{knowledge} = \sum\limits_{i=1}^n R_i$, where $n$ is how many cards we’ve learned, and $R_i$ is the probability we can recall the i<sup>th</sup> card.
 
+Below is a graph that shows how knowledge depends on desired retention. On all of these graphs the Y axis doesn't have values, because they depend on many things (FSRS parameters, time spent per card, deck size, new card limits, etc.) and don't provide valuable insights. It's the shape of the graphs that matters.
+
+![image](https://github.com/user-attachments/assets/1fbaf201-6697-467e-adef-7bf5958e4184)
+
 However, a high desired retention means we must review cards more often, which increases our workload. If we decrease the desired retention, the workload and the knowledge decrease. However, if the desired retention is very low, we forget a lot and have to relearn cards, again increasing our workload. So, there are two "forces" at play here:
 1) As desired retention increases, intervals become shorter, which increases the number of reviews per day.
 2) As desired retention decreases, we forget more and must re-learn more of our material.
@@ -27,7 +31,7 @@ As a result, if we plot the workload as a function of desired retention, the gra
 
 A similar graph is obtained if we divide workload by the acquired knowledge (the formula at the beginning of this article), which tells us how much we will have to study *relative* to how much we will remember. However, the value of the desired retention that corresponds to this minimum is slightly different.
 
-![image](https://github.com/user-attachments/assets/1fbaf201-6697-467e-adef-7bf5958e4184)![image](https://github.com/user-attachments/assets/b72af322-be5e-48ce-9065-7fd259779837)
+![image](https://github.com/user-attachments/assets/b72af322-be5e-48ce-9065-7fd259779837)
 
 Minimizing workload/knowledge seems to be more practical than minimizing the workload. For example, if you had to study 30 minutes per day to achieve 80% retention and 31 minutes per day to achieve 90% retention, you would likely agree to study for one extra minute to remember 10% more.
 
