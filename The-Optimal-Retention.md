@@ -15,7 +15,7 @@ Total knowledge can be taken as the sum of the probability of recall of each car
 
 Mathematically, $\text{knowledge} = \sum\limits_{i=1}^n R_i$, where $n$ is how many cards we’ve learned, and $R_i$ is the probability we can recall the i<sup>th</sup> card.
 
-Below is a graph that shows how knowledge depends on desired retention. On all of the graphs in this article, the Y axis doesn't have values because they depend on many things (FSRS parameters, time spent per card, deck size, new card limits, etc.) and don't provide valuable insights. It's the shape of the graphs that matters.
+Below is a graph that shows how knowledge depends on desired retention. On all of the graphs in this article, the Y axis doesn't have values because they depend on many things (FSRS parameters, time spent per card, deck size, new card limits, etc.) and don't provide valuable insights. It's the overall shape that matters.
 
 ![image](https://github.com/user-attachments/assets/1fbaf201-6697-467e-adef-7bf5958e4184)
 
