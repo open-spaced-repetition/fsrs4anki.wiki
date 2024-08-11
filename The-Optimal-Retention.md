@@ -29,7 +29,7 @@ As a result, if we plot the workload as a function of desired retention, the gra
 
 ![image](https://github.com/user-attachments/assets/57e1c61a-c288-401c-848a-8723d81c7ac7)
 
-A similar graph is obtained if we divide workload by the acquired knowledge (the formula at the beginning of this article), which tells us how much we will have to study *relative* to how much we will remember. However, the value of the desired retention that corresponds to this minimum is slightly different.
+A similar graph is obtained if we divide workload by the acquired knowledge (the formula at the beginning of this article), which tells us how much we will have to study *relative* to how much we will remember. The value of the desired retention that corresponds to this minimum is slightly different.
 
 ![image](https://github.com/user-attachments/assets/b72af322-be5e-48ce-9065-7fd259779837)
 
