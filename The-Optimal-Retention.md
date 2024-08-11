@@ -19,7 +19,7 @@ Below is a graph that shows how knowledge depends on desired retention. On all o
 
 ![image](https://github.com/user-attachments/assets/1fbaf201-6697-467e-adef-7bf5958e4184)
 
-However, a high desired retention means we must review cards more often, which increases our workload. If we decrease the desired retention, the workload and the knowledge decrease. However, if the desired retention is very low, we forget a lot and have to relearn cards, again increasing our workload. So, there are two "forces" at play here:
+A high desired retention means we must review cards more often, which increases our workload. If we decrease the desired retention, the workload and the knowledge decrease. However, if the desired retention is very low, we forget a lot and have to relearn cards, again increasing our workload. So, there are two "forces" at play here:
 1) As desired retention increases, intervals become shorter, which increases the number of reviews per day.
 2) As desired retention decreases, we forget more and must re-learn more of our material.
 
