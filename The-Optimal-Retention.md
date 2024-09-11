@@ -33,7 +33,7 @@ A similar graph is obtained if we divide workload by the acquired knowledge (the
 
 ![image](https://github.com/user-attachments/assets/b72af322-be5e-48ce-9065-7fd259779837)
 
-Minimizing workload/knowledge seems to be more practical than minimizing the workload. For example, if you had to study 30 minutes per day to achieve 80% retention and 31 minutes per day to achieve 90% retention, you would likely agree to study for one extra minute to remember 10% more.
+Minimizing workload/knowledge seems to be more practical than minimizing the workload. Exaggerated example: if you had to study 30 minutes per day to achieve 80% retention and 31 minutes per day to achieve 90% retention, you would likely agree to study for one extra minute to remember 10% more.
 
 # Simulation
 
