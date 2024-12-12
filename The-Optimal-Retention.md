@@ -44,14 +44,14 @@ Code: https://github.com/open-spaced-repetition/fsrs-rs/blob/0634cb08b08fecb96b0
 Here's a step-by-step overview of the simulation:
 
 1. **Initialization and Configuration Reading**:
-   - Extract various parameters from the `SimulatorConfig` configuration, such as deck size, learning span, maximum cost per day, etc. Here and hereafter "cost" refers to seconds of studying.
+   - Extract various parameters from the `SimulatorConfig` configuration, such as deck size, learning span (the number of days to simulate), maximum cost per day, etc. Here and hereafter "cost" refers to seconds of studying.
    - Initialize the `card_table` as a zero matrix, then fill it with initial values based on the configuration (like learning span and very small values for difficulty and stability).
 
 2. **Initialize Daily Counters and Cost Arrays**:
    - Initialize arrays for daily review counts, learning counts, memorized counts, and total daily costs.
 
 3. **Simulation Loop**:
-   - For each day (within the learning span, "Days to simulate"), perform the following steps:
+   - For each day, within the learning span, perform the following steps:
      - Calculate the elapsed days since the last review (`delta_t`) and retrievability for learned cards based on the card's stability and last review date.
      - Determine which cards need to be reviewed and generate random values for these cards to later decide if they are forgotten. The probability that a user will press Good/Hard/Easy is estimated from the user's review history.
      - Based on retrievability and random values, determine which cards are forgotten and assign ratings to cards that need to be reviewed.
