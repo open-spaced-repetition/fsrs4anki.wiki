@@ -15,9 +15,9 @@ The comparison of SM-2, FSRS v3, FSRS v4, and other algorithms: [The Benchmark](
 
 How did I come up with what became FSRS: [Spaced Repetition Algorithm: A Three‐Day Journey from Novice to Expert](https://github.com/open-spaced-repetition/fsrs4anki/wiki/Spaced-Repetition-Algorithm:-A-Three%E2%80%90Day-Journey-from-Novice-to-Expert)
 
-
 Other resources/tools: 
 
 - [Some posts and articles about FSRS](https://www.reddit.com/r/Anki/comments/18jvyun/some_posts_and_articles_about_fsrs/)
 - [Expertium's blog about spaced repetition](https://expertium.github.io/), which features multiple articles about FSRS.
 - [Anki FSRS Visualizer (open-spaced-repetition.github.io)](https://open-spaced-repetition.github.io/anki_fsrs_visualizer/)
+- [The History of FSRS for Anki](https://l-m-sherlock.notion.site/The-History-of-FSRS-for-Anki-1e6c250163a180a4bfd7fb1fee2a3043)
