@@ -3,17 +3,17 @@
 
 # Welcome to the FSRS4Anki wiki!
 
-A brief overview of FSRS: [ABC of FSRS](https://github.com/open-spaced-repetition/fsrs4anki/wiki/ABC-of-FSRS)
+A brief overview of FSRS: [ABC of FSRS](https://github.com/open-spaced-repetition/awesome-fsrs/wiki/ABC-of-FSRS)
 
 Frequently asked questions about FSRS: [FAQ](https://github.com/open-spaced-repetition/fsrs4anki/wiki/FAQ)
 
-The formulas of memory used in FSRS: [The Algorithm](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-Algorithm)
+The formulas of memory used in FSRS: [The Algorithm](https://github.com/open-spaced-repetition/awesome-fsrs/wiki/The-Algorithm)
 
-The training process of FSRS: [The mechanism of optimization](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-mechanism-of-optimization)
+The training process of FSRS: [The mechanism of optimization](https://github.com/open-spaced-repetition/awesome-fsrs/wiki/The-mechanism-of-optimization)
 
 The comparison of SM-2, FSRS v3, FSRS v4, and other algorithms: [The Benchmark](https://github.com/open-spaced-repetition/srs-benchmark)
 
-How did I come up with what became FSRS: [Spaced Repetition Algorithm: A Three‐Day Journey from Novice to Expert](https://github.com/open-spaced-repetition/fsrs4anki/wiki/Spaced-Repetition-Algorithm:-A-Three%E2%80%90Day-Journey-from-Novice-to-Expert)
+How did I come up with what became FSRS: [Spaced Repetition Algorithm: A Three‐Day Journey from Novice to Expert](https://github.com/open-spaced-repetition/awesome-fsrs/wiki/Spaced-Repetition-Algorithm:-A-Three%E2%80%90Day-Journey-from-Novice-to-Expert)
 
 Other resources/tools: 
 
